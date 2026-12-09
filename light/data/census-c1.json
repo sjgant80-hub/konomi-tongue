@@ -1,0 +1,64 @@
+{
+ "kind": "konomi-tongue.light.census",
+ "v": 2,
+ "name": "C1",
+ "at": "2026-12-09T21:27:44.741Z",
+ "against": "census-c0.json",
+ "organs": 738,
+ "c0": {
+  "organs": 738,
+  "nodeStore": 284,
+  "browserStore": 427,
+  "channelOnly": 27,
+  "carryingLight": 14
+ },
+ "speaking": 15,
+ "speakingParts": {
+  "before": 12,
+  "rippleWired": 2,
+  "router": 1,
+  "alreadyHadShim": 0
+ },
+ "carrying": 223,
+ "held": 34,
+ "deferred": 6,
+ "skipped": {
+  "browserStore": 427,
+  "channelOnly": 27,
+  "archived": 1,
+  "fork": 5,
+  "unread": 0,
+  "total": 460
+ },
+ "eligible": 278,
+ "notVisited": 0,
+ "carryingReasons": {
+  "no ES module writes JSON in a shape the codemod rewrites": 101,
+  "writes a committed data file, which pages or CI may read": 68,
+  "the file name says credential, report, configuration or result: kept as text": 43,
+  "writes a file in the repository that is not git-ignored": 41,
+  "the path of a write is not statically one .json or .jsonl file": 35,
+  "its own commands cannot gate it in a bare clone": 17,
+  "writes into an output folder that pages, people or customers read": 12,
+  "another estate repository (or a local script) names the same file": 11,
+  "a read or write in a shape the codemod does not rewrite": 10,
+  "the file name says configuration: kept as text": 8,
+  "an append-only log: the shim rewrites the whole store on every append, so it is left for a decision": 7,
+  "a reader outside the wired code takes the file as text": 3,
+  "wiring was undone: it broke the repository's own gate": 2
+ },
+ "heldReasons": {
+  "wiring was undone: it broke the repository's own gate": 2,
+  "a test or CI step of the repository pins or walks vendor/ or the whole tree (held, or reverted after its CI went red)": 25,
+  "its CI went from green to red with the carry: reverted": 3,
+  "its own tests failed with the carry": 4
+ },
+ "ci": {
+  "success": 204,
+  "failure": 3,
+  "none": 22,
+  "pending": 0,
+  "unknown": 0
+ },
+ "sum": 738
+}

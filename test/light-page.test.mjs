@@ -288,6 +288,22 @@ test('the page\'s own script computes the cost case with the gated kernel, and s
   assert.equal(els.get('cc-rows').innerHTML, '');
 });
 
+test('the ripple section is exactly what the records make, number for number, and the buckets add up to the organs', async () => {
+  const { section } = await import('../light/ripple-section.mjs');
+  const J = (p) => JSON.parse(read('data/' + p));
+  const rec = { c0: J('census-c0.json'), c1: J('census-c1.json'), run: J('ripple-run.json'), shim: J('store-shim-run.json'), phase2: J('phase2-stores.json') };
+  const a = HTML.indexOf('<!-- ripple:start -->'), b = HTML.indexOf('<!-- ripple:end -->');
+  assert.ok(a > 0 && b > a, 'the section is on the page between its markers');
+  assert.equal(HTML.slice(a + '<!-- ripple:start -->'.length + 1, b - 1), section(rec), 'run node light/tools/ripple-apply.mjs');
+  assert.ok(HTML.includes('href="#ripple"') && /id="ripple"/.test(HTML), 'linked from the top, and the anchor exists');
+  const { c0, c1 } = rec;
+  assert.equal(c1.speaking + c1.carrying + c1.held + c1.deferred + c1.skipped.total, c0.organs, 'every organ is in exactly one bucket');
+  assert.equal(c1.organs, c0.organs);
+  assert.equal(c1.notVisited, 0, 'every eligible repository was visited (or the page says how many were not: ' + c1.notVisited + ')');
+  assert.ok(!/C:[\\/]Users|\.si-didy|@users\.noreply|ghp_|sk-[a-z]/i.test(section(rec)), 'no local path, address or key');
+  for (const v of rec.shim.verdicts) assert.equal(typeof v.pass, 'boolean');
+});
+
 test('the commands in Start here run as written: files that exist, and no bare-directory test run (Node 22+ refuses it)', () => {
   const sec = HTML.slice(HTML.indexOf('<section id="start"'), HTML.indexOf('</section>', HTML.indexOf('<section id="start"')));
   const cmds = [...sec.matchAll(/<span class="mono">(node [^<]+)<\/span>/g)].map((m) => m[1]);

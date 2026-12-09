@@ -1,0 +1,18 @@
+{
+ "kind": "konomi-tongue.light.phase2",
+ "v": 1,
+ "at": "2026-12-09",
+ "what": "Eight stores of one machine's night organs and model router, moved to the LIGHT store shim on 9 December 2026 after a verified round trip. Plain numbers; the organs are not named. The router's files convert on its next restart: they are measured here in memory, byte for byte.",
+ "stores": [
+  { "label": "a research log, one record a night", "kind": "jsonl", "before": 26285, "after": 7439, "moved": true },
+  { "label": "a retrieval index with embedding vectors", "kind": "jsonl", "before": 496660, "after": 184145, "moved": true },
+  { "label": "a nightly metrics log", "kind": "jsonl", "before": 2904, "after": 424, "moved": true },
+  { "label": "an archive of builds", "kind": "json", "before": 10091, "after": 1826, "moved": true },
+  { "label": "an outbound-message ledger", "kind": "json", "before": 1159, "after": 309, "moved": true },
+  { "label": "a read-marker file", "kind": "json", "before": 644, "after": 225, "moved": true },
+  { "label": "a day of model-call receipts (2 Dec)", "kind": "jsonl", "before": 14564, "after": 1423, "moved": "on the router's restart" },
+  { "label": "a day of model-call receipts (8 Dec)", "kind": "jsonl", "before": 5344, "after": 651, "moved": "on the router's restart" },
+  { "label": "the router's rotation state", "kind": "json", "before": 319, "after": 220, "moved": "on the router's restart" },
+  { "label": "the router's daily counters", "kind": "json", "before": 41, "after": 96, "moved": "on the router's restart", "note": "a 41-byte file is larger in LIGHT; the shim does not yet fall back to plain below its break-even" }
+ ]
+}

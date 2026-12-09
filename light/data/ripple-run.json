@@ -1,0 +1,32 @@
+{
+ "kind": "konomi-tongue.light.ripple",
+ "v": 1,
+ "name": "ripple",
+ "at": "2026-12-09T21:27:44.741Z",
+ "landed": 229,
+ "reverted": 6,
+ "wiredRepos": 2,
+ "wiredFiles": 2,
+ "gate": {
+  "ownCommands": 197,
+  "noTestsOfTheirOwn": 32
+ },
+ "ci": {
+  "success": 204,
+  "failure": 3,
+  "none": 22,
+  "pending": 0,
+  "unknown": 0
+ },
+ "compression": {
+  "repos": 179,
+  "files": 1056,
+  "bytesIn": 88703693,
+  "bytesOut": 9683331,
+  "ratio": 9.16,
+  "medianRepo": 3.77,
+  "p10": 2.61,
+  "p90": 11.49,
+  "roundTripFailures": 0
+ }
+}
