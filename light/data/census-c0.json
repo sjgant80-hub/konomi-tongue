@@ -1,0 +1,39 @@
+{
+ "kind": "konomi-tongue.light.census",
+ "v": 2,
+ "name": "C0",
+ "at": "2026-12-09T17:22:02.388Z",
+ "what": "The estate before the ripple: which repositories keep a store or speak on a channel, and how many of them carry LIGHT. Counted over every repository on GitHub at the time, each read from a fresh shallow clone, by fixed patterns, no model. Names stay local; the numbers and the hashes of the sorted name lists are here.",
+ "rule": "scripts/light-census.mjs in sjgant80-hub/house-standard (rule v2): over git-tracked .mjs .js .cjs .ts .html files under 1 MB (not vendor, node_modules, tests): node-store = writes JSON to disk; browser-store = indexedDB, localStorage or sessionStorage; channel = WebRTC, WebSocket, BroadcastChannel or a node-to-node share; light = vendored LIGHT.",
+ "listed": 1874,
+ "private": 64,
+ "archived": 141,
+ "forks": 36,
+ "read": 1871,
+ "unread": 3,
+ "organs": 738,
+ "nodeStore": 284,
+ "browserStore": 427,
+ "channelOnly": 27,
+ "organsPrivate": 42,
+ "organsArchived": 6,
+ "organsForks": 15,
+ "carryingLightAtCount": 14,
+ "carryingLightNote": "two of these (the house standard and the model router) were moved to LIGHT earlier the same day by phases 1 and 2 of this task; twelve carried it before",
+ "ripple": {
+  "eligible": 278,
+  "rule": "node-store, live, not a fork",
+  "eligibleSha256": "fce2e60e04ed012fa0aebf27a632385eab89ee65793828914b93764f6702b1b8",
+  "listSha256": "c432415f7c6f87a1a2b7a7af1e6e5f6dde92201bc2ef7e203c9d244543b40c52"
+ },
+ "reach": {
+  "node": "the ripple carries the shim and wires unambiguous stores in node-store repositories; browser-store and channel-only organs are not reached by a node shim and are counted as skipped, with that reason"
+ },
+ "sealed": [
+  "C1a every eligible repository ends as speaking, carrying or held, with its reason: the three add up to the eligible count",
+  "C1b nothing is forced: no force-push, no private repository made public, no archived repository touched",
+  "C1c every landed repository holds the vendored shim at the pushed commit, SHA-pinned, and its pin test passes",
+  "C1d a repository counts as speaking only when its own gate passed with the wiring and a round trip of its JSON files came back byte for byte",
+  "C1e a repository whose wiring breaks its own gate falls back to carrying, and says so"
+ ]
+}
