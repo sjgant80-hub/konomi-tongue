@@ -2,7 +2,7 @@
  "kind": "konomi-tongue.light.census",
  "v": 2,
  "name": "C1",
- "at": "2026-12-09T21:27:44.741Z",
+ "at": "2026-12-09T21:42:08.956Z",
  "against": "census-c0.json",
  "organs": 738,
  "c0": {
@@ -19,9 +19,9 @@
   "router": 1,
   "alreadyHadShim": 0
  },
- "carrying": 223,
- "held": 34,
- "deferred": 6,
+ "carrying": 227,
+ "held": 35,
+ "deferred": 1,
  "skipped": {
   "browserStore": 427,
   "channelOnly": 27,
@@ -34,30 +34,30 @@
  "notVisited": 0,
  "carryingReasons": {
   "no ES module writes JSON in a shape the codemod rewrites": 101,
-  "writes a committed data file, which pages or CI may read": 68,
-  "the file name says credential, report, configuration or result: kept as text": 43,
-  "writes a file in the repository that is not git-ignored": 41,
-  "the path of a write is not statically one .json or .jsonl file": 35,
+  "writes a committed data file, which pages or CI may read": 69,
+  "writes a file in the repository that is not git-ignored": 44,
+  "the file name says credential, report, configuration or result: kept as text": 44,
+  "the path of a write is not statically one .json or .jsonl file": 38,
   "its own commands cannot gate it in a bare clone": 17,
   "writes into an output folder that pages, people or customers read": 12,
   "another estate repository (or a local script) names the same file": 11,
   "a read or write in a shape the codemod does not rewrite": 10,
+  "an append-only log: the shim rewrites the whole store on every append, so it is left for a decision": 8,
   "the file name says configuration: kept as text": 8,
-  "an append-only log: the shim rewrites the whole store on every append, so it is left for a decision": 7,
   "a reader outside the wired code takes the file as text": 3,
   "wiring was undone: it broke the repository's own gate": 2
  },
  "heldReasons": {
+  "a test or CI step of the repository pins or walks vendor/ or the whole tree (held, or reverted after its CI went red)": 26,
   "wiring was undone: it broke the repository's own gate": 2,
-  "a test or CI step of the repository pins or walks vendor/ or the whole tree (held, or reverted after its CI went red)": 25,
   "its CI went from green to red with the carry: reverted": 3,
   "its own tests failed with the carry": 4
  },
  "ci": {
-  "success": 204,
+  "success": 206,
   "failure": 3,
-  "none": 22,
-  "pending": 0,
+  "none": 23,
+  "pending": 1,
   "unknown": 0
  },
  "sum": 738
